@@ -26,6 +26,12 @@ Lens records Python model calls in SQLite and compares evaluation runs. The offl
 
 Ask which projects use a technology or how a feature works. The agent chooses GitHub tools, retrieves relevant repository content and cites the sources behind its answer.
 
+### [Kramloom](https://github.com/amangit1314/kramloom) · Java practice in the browser
+
+I turned my Java study archive into a practice studio. Kramloom runs Java locally with WebAssembly, saves drafts and streaks in the browser, and unlocks each reference after your first submission. Seven exercises have automated checks across 27 cases. The other 441 are for self-review.
+
+[Try reversing an array](https://amangit1314.github.io/kramloom/problems/reverse-an-array/) · [Browse the sheet](https://amangit1314.github.io/kramloom/) · [Preview release](https://github.com/amangit1314/kramloom/releases/tag/v3.0.0-alpha.2)
+
 ## Document AI
 
 I built two private demos with synthetic data to illustrate techniques from my professional work. These results come from offline tests.
