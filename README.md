@@ -35,14 +35,131 @@ I built two private demos with synthetic data to illustrate techniques from my p
 | **DocVision AI** | A reviewer can trace an extracted value to its page and bounding box. When the same amount appears twice, even on different pages, the demo asks for review instead of highlighting an arbitrary match. |
 | **TemplateForge AI** | A user maps nested data to a template, reviews a version and approves it for export. A 100-row test checked every label and quantity across HTML, DOCX and an eight-page PDF. |
 
-## Tools I use
+## Technologies I work with
 
-- **Backend** · FastAPI, Node.js, Express, PostgreSQL, Prisma, Redis
-- **AI applications** · Retrieval, tool calling, Gemini, sentence embeddings, pgvector, evaluation
-- **Delivery** · Next.js, React, Docker, Supabase, Google Cloud Run, GitHub Actions
+**AI & document processing**<br>
+Python, FastAPI, Gemini, PyTorch, sentence embeddings, pgvector, Pydantic and Jinja2. I use them for retrieval, ranking, extraction and document generation.
+
+![AI and document processing](https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow,postgres)
+
+**Backend & APIs**<br>
+Node.js, NestJS, Express, FastAPI, Python, JavaScript, TypeScript, GraphQL, Go, Java and Spring Boot
+
+![Backend technologies](https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,python,javascript,typescript,graphql,go,java,spring)
+
+**Databases & storage**<br>
+PostgreSQL, MySQL, DynamoDB, Redis, Prisma, MongoDB, SQLite and Supabase
+
+![Database technologies](https://skillicons.dev/icons?i=postgres,mysql,dynamodb,redis,prisma,mongodb,sqlite,supabase)
+
+**Frontend & mobile**<br>
+Next.js, React, Tailwind CSS, Three.js, Vite, Vitest, Dart, Flutter and Kotlin
+
+![Frontend and mobile technologies](https://skillicons.dev/icons?i=nextjs,react,tailwind,threejs,vite,vitest,dart,flutter,kotlin)
+
+**Cloud, infrastructure & observability**<br>
+AWS, Google Cloud, Docker, Kubernetes, GitHub Actions, Vercel, Kafka, Grafana, Prometheus, RabbitMQ, Nginx, Firebase and Terraform
+
+![Cloud and infrastructure technologies](https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,githubactions,vercel,kafka,grafana,prometheus,rabbitmq,nginx,firebase,terraform&perline=7)
+
+## Languages across my public repositories
+
+GitHub measures these percentages by code size. Private projects and professional work are outside this breakdown.
+
+<!-- charts:start -->
+
+![Language percentages across public repositories](./assets/languages.svg)
+
+<details>
+<summary>All languages and percentages</summary>
+
+| Language | Share of code |
+| --- | ---: |
+| TypeScript | 52.95% |
+| Dart | 19.83% |
+| Java | 7.69% |
+| JavaScript | 6.08% |
+| Shell | 4.62% |
+| Python | 1.70% |
+| CSS | 1.41% |
+| HTML | 1.34% |
+| Kotlin | 1.19% |
+| C++ | 0.99% |
+| SCSS | 0.85% |
+| CMake | 0.53% |
+| Ruby | 0.30% |
+| Swift | 0.25% |
+| Objective-C | 0.15% |
+| C | 0.05% |
+| PLpgSQL | 0.03% |
+| Dockerfile | 0.02% |
+| Mako | &lt;0.01% |
+| EJS | &lt;0.01% |
+
+</details>
 
 ## GitHub activity
 
-![Contributions, active days and longest streak over 180 days, grouped into five-day bars](./assets/activity.svg)
+![Contributions over the last 180 days](./assets/activity.svg)
+
+Expand a period to see contributions, active days and the longest streak within it.
+
+<details>
+<summary><b>All time</b> · 2,276 contributions</summary>
+
+![All time GitHub activity](./assets/all-time.svg)
+
+</details>
+
+<details>
+<summary><b>2026</b> · 368 contributions</summary>
+
+![2026 GitHub activity](./assets/2026.svg)
+
+</details>
+
+<details>
+<summary><b>2025</b> · 260 contributions</summary>
+
+![2025 GitHub activity](./assets/2025.svg)
+
+</details>
+
+<details>
+<summary><b>2024</b> · 281 contributions</summary>
+
+![2024 GitHub activity](./assets/2024.svg)
+
+</details>
+
+<details>
+<summary><b>2023</b> · 376 contributions</summary>
+
+![2023 GitHub activity](./assets/2023.svg)
+
+</details>
+
+<details>
+<summary><b>2022</b> · 322 contributions</summary>
+
+![2022 GitHub activity](./assets/2022.svg)
+
+</details>
+
+<details>
+<summary><b>2021</b> · 502 contributions</summary>
+
+![2021 GitHub activity](./assets/2021.svg)
+
+</details>
+
+<details>
+<summary><b>2020</b> · 167 contributions</summary>
+
+![2020 GitHub activity](./assets/2020.svg)
+
+</details>
+
+<!-- charts:end -->
 
 [Chart source](./scripts/activity.py) · [Daily refresh](https://github.com/amangit1314/amangit1314/actions/workflows/activity.yml)
