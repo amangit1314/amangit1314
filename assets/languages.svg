@@ -3,22 +3,22 @@
 <rect width="864" height="421" rx="16" fill="#101923"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="32" y="34" text-anchor="start" font-size="16" fill="#62e1bc">LANGUAGES   /   PUBLIC CODE</text>
-<text x="832" y="34" text-anchor="end" font-size="15" fill="#c6d6e4">68 repositories  ·  22 Dec 2026</text>
+<text x="832" y="34" text-anchor="end" font-size="15" fill="#c6d6e4">69 repositories  ·  23 Dec 2026</text>
 <text x="32" y="74" text-anchor="start" font-size="18" fill="#ffffff">TypeScript</text>
 <rect x="190.00" y="61" width="520.00" height="14" rx="3" fill="#263846"><title></title></rect>
-<rect x="190.00" y="61" width="280.50" height="14" rx="3" fill="#64dfbe"><title>TypeScript</title></rect>
-<text x="832" y="74" text-anchor="end" font-size="18" fill="#ffffff">53.94%</text>
+<rect x="190.00" y="61" width="280.43" height="14" rx="3" fill="#64dfbe"><title>TypeScript</title></rect>
+<text x="832" y="74" text-anchor="end" font-size="18" fill="#ffffff">53.93%</text>
 <text x="32" y="110" text-anchor="start" font-size="18" fill="#ffffff">Dart</text>
 <rect x="190.00" y="97" width="520.00" height="14" rx="3" fill="#263846"><title></title></rect>
-<rect x="190.00" y="97" width="104.85" height="14" rx="3" fill="#64dfbe"><title>Dart</title></rect>
+<rect x="190.00" y="97" width="104.83" height="14" rx="3" fill="#64dfbe"><title>Dart</title></rect>
 <text x="832" y="110" text-anchor="end" font-size="18" fill="#ffffff">20.16%</text>
 <text x="32" y="146" text-anchor="start" font-size="18" fill="#ffffff">Java</text>
 <rect x="190.00" y="133" width="520.00" height="14" rx="3" fill="#263846"><title></title></rect>
-<rect x="190.00" y="133" width="40.61" height="14" rx="3" fill="#64dfbe"><title>Java</title></rect>
+<rect x="190.00" y="133" width="40.60" height="14" rx="3" fill="#64dfbe"><title>Java</title></rect>
 <text x="832" y="146" text-anchor="end" font-size="18" fill="#ffffff">7.81%</text>
 <text x="32" y="182" text-anchor="start" font-size="18" fill="#ffffff">JavaScript</text>
 <rect x="190.00" y="169" width="520.00" height="14" rx="3" fill="#263846"><title></title></rect>
-<rect x="190.00" y="169" width="32.21" height="14" rx="3" fill="#86bbf8"><title>JavaScript</title></rect>
+<rect x="190.00" y="169" width="32.20" height="14" rx="3" fill="#86bbf8"><title>JavaScript</title></rect>
 <text x="832" y="182" text-anchor="end" font-size="18" fill="#ffffff">6.19%</text>
 <text x="32" y="218" text-anchor="start" font-size="18" fill="#ffffff">Shell</text>
 <rect x="190.00" y="205" width="520.00" height="14" rx="3" fill="#263846"><title></title></rect>
@@ -38,7 +38,7 @@
 <text x="832" y="326" text-anchor="end" font-size="18" fill="#ffffff">1.01%</text>
 <text x="32" y="362" text-anchor="start" font-size="18" fill="#ffffff">Other</text>
 <rect x="190.00" y="349" width="520.00" height="14" rx="3" fill="#263846"><title></title></rect>
-<rect x="190.00" y="349" width="16.73" height="14" rx="3" fill="#86bbf8"><title>Other</title></rect>
-<text x="832" y="362" text-anchor="end" font-size="18" fill="#ffffff">3.22%</text>
+<rect x="190.00" y="349" width="16.85" height="14" rx="3" fill="#86bbf8"><title>Other</title></rect>
+<text x="832" y="362" text-anchor="end" font-size="18" fill="#ffffff">3.24%</text>
 <text x="32" y="398" text-anchor="start" font-size="15" fill="#c6d6e4">Share of language bytes measured by GitHub · excludes forks and this profile</text>
 </g></svg>

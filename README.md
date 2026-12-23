@@ -81,7 +81,7 @@ GitHub measures these percentages by code size. Private projects and professiona
 
 | Language | Share of code |
 | --- | ---: |
-| TypeScript | 53.94% |
+| TypeScript | 53.93% |
 | Dart | 20.16% |
 | Java | 7.81% |
 | JavaScript | 6.19% |
@@ -89,7 +89,7 @@ GitHub measures these percentages by code size. Private projects and professiona
 | Python | 1.74% |
 | Kotlin | 1.21% |
 | C++ | 1.01% |
-| HTML | 0.96% |
+| HTML | 0.99% |
 | CSS | 0.72% |
 | CMake | 0.54% |
 | Ruby | 0.30% |
@@ -111,14 +111,14 @@ GitHub measures these percentages by code size. Private projects and professiona
 Expand a period to see contributions, active days and the longest streak within it.
 
 <details>
-<summary><b>All time</b> · 2,335 contributions</summary>
+<summary><b>All time</b> · 2,347 contributions</summary>
 
 ![All time GitHub activity](./assets/all-time.svg)
 
 </details>
 
 <details>
-<summary><b>2026</b> · 427 contributions</summary>
+<summary><b>2026</b> · 439 contributions</summary>
 
 ![2026 GitHub activity](./assets/2026.svg)
 

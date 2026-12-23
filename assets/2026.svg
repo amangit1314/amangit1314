@@ -3,23 +3,23 @@
 <rect width="864" height="294" rx="16" fill="#101923"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="32" y="34" text-anchor="start" font-size="16" fill="#62e1bc">2026</text>
-<text x="832" y="34" text-anchor="end" font-size="15" fill="#c6d6e4">01 Jan 2026 – 22 Dec 2026</text>
-<text x="32" y="81" text-anchor="start" font-size="34" fill="#ffffff">427</text>
+<text x="832" y="34" text-anchor="end" font-size="15" fill="#c6d6e4">01 Jan 2026 – 23 Dec 2026</text>
+<text x="32" y="81" text-anchor="start" font-size="34" fill="#ffffff">439</text>
 <text x="32" y="105" text-anchor="start" font-size="17" fill="#c6d6e4">Contributions</text>
-<text x="302" y="81" text-anchor="start" font-size="34" fill="#ffffff">55</text>
+<text x="302" y="81" text-anchor="start" font-size="34" fill="#ffffff">56</text>
 <text x="302" y="105" text-anchor="start" font-size="17" fill="#c6d6e4">Active days</text>
 <text x="572" y="81" text-anchor="start" font-size="34" fill="#ffffff">10</text>
 <text x="572" y="105" text-anchor="start" font-size="17" fill="#c6d6e4">Longest streak · days</text>
 <rect x="32.00" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 1 · 0</title></rect>
 <rect x="47.69" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 2 · 0</title></rect>
 <rect x="63.37" y="232" width="12.24" height="3" rx="3" fill="#64dfbe"><title>Week 3 · 2</title></rect>
-<rect x="79.06" y="220" width="12.24" height="15" rx="3" fill="#64dfbe"><title>Week 4 · 16</title></rect>
-<rect x="94.75" y="229" width="12.24" height="6" rx="3" fill="#64dfbe"><title>Week 5 · 6</title></rect>
-<rect x="110.43" y="228" width="12.24" height="7" rx="3" fill="#64dfbe"><title>Week 6 · 7</title></rect>
+<rect x="79.06" y="222" width="12.24" height="13" rx="3" fill="#64dfbe"><title>Week 4 · 16</title></rect>
+<rect x="94.75" y="230" width="12.24" height="5" rx="3" fill="#64dfbe"><title>Week 5 · 6</title></rect>
+<rect x="110.43" y="229" width="12.24" height="6" rx="3" fill="#64dfbe"><title>Week 6 · 7</title></rect>
 <rect x="126.12" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 7 · 0</title></rect>
 <rect x="141.80" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 8 · 0</title></rect>
 <rect x="157.49" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 9 · 0</title></rect>
-<rect x="173.18" y="230" width="12.24" height="5" rx="3" fill="#64dfbe"><title>Week 10 · 5</title></rect>
+<rect x="173.18" y="231" width="12.24" height="4" rx="3" fill="#64dfbe"><title>Week 10 · 5</title></rect>
 <rect x="188.86" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 11 · 0</title></rect>
 <rect x="204.55" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 12 · 0</title></rect>
 <rect x="220.24" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 13 · 0</title></rect>
@@ -35,15 +35,15 @@
 <rect x="377.10" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 23 · 0</title></rect>
 <rect x="392.78" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 24 · 0</title></rect>
 <rect x="408.47" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 25 · 0</title></rect>
-<rect x="424.16" y="221" width="12.24" height="14" rx="3" fill="#64dfbe"><title>Week 26 · 15</title></rect>
-<rect x="439.84" y="205" width="12.24" height="30" rx="3" fill="#64dfbe"><title>Week 27 · 32</title></rect>
-<rect x="455.53" y="219" width="12.24" height="16" rx="3" fill="#64dfbe"><title>Week 28 · 17</title></rect>
+<rect x="424.16" y="222" width="12.24" height="13" rx="3" fill="#64dfbe"><title>Week 26 · 15</title></rect>
+<rect x="439.84" y="208" width="12.24" height="27" rx="3" fill="#64dfbe"><title>Week 27 · 32</title></rect>
+<rect x="455.53" y="221" width="12.24" height="14" rx="3" fill="#64dfbe"><title>Week 28 · 17</title></rect>
 <rect x="471.22" y="232" width="12.24" height="3" rx="3" fill="#64dfbe"><title>Week 29 · 1</title></rect>
-<rect x="486.90" y="229" width="12.24" height="6" rx="3" fill="#64dfbe"><title>Week 30 · 6</title></rect>
-<rect x="502.59" y="188" width="12.24" height="47" rx="3" fill="#64dfbe"><title>Week 31 · 51</title></rect>
-<rect x="518.27" y="170" width="12.24" height="65" rx="3" fill="#64dfbe"><title>Week 32 · 70</title></rect>
-<rect x="533.96" y="204" width="12.24" height="31" rx="3" fill="#64dfbe"><title>Week 33 · 33</title></rect>
-<rect x="549.65" y="194" width="12.24" height="41" rx="3" fill="#64dfbe"><title>Week 34 · 44</title></rect>
+<rect x="486.90" y="230" width="12.24" height="5" rx="3" fill="#64dfbe"><title>Week 30 · 6</title></rect>
+<rect x="502.59" y="192" width="12.24" height="43" rx="3" fill="#64dfbe"><title>Week 31 · 51</title></rect>
+<rect x="518.27" y="176" width="12.24" height="59" rx="3" fill="#64dfbe"><title>Week 32 · 70</title></rect>
+<rect x="533.96" y="207" width="12.24" height="28" rx="3" fill="#64dfbe"><title>Week 33 · 33</title></rect>
+<rect x="549.65" y="198" width="12.24" height="37" rx="3" fill="#64dfbe"><title>Week 34 · 44</title></rect>
 <rect x="565.33" y="232" width="12.24" height="3" rx="3" fill="#64dfbe"><title>Week 35 · 1</title></rect>
 <rect x="581.02" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 36 · 0</title></rect>
 <rect x="596.71" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 37 · 0</title></rect>
@@ -60,7 +60,7 @@
 <rect x="769.25" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 48 · 0</title></rect>
 <rect x="784.94" y="232" width="12.24" height="3" rx="3" fill="#344757"><title>Week 49 · 0</title></rect>
 <rect x="800.63" y="232" width="12.24" height="3" rx="3" fill="#64dfbe"><title>Week 50 · 3</title></rect>
-<rect x="816.31" y="130" width="12.24" height="105" rx="3" fill="#64dfbe"><title>Week 51 · 113</title></rect>
+<rect x="816.31" y="130" width="12.24" height="105" rx="3" fill="#64dfbe"><title>Week 51 · 125</title></rect>
 <text x="32" y="270" text-anchor="start" font-size="15" fill="#c6d6e4">Seven-day totals</text>
-<text x="832" y="270" text-anchor="end" font-size="15" fill="#c6d6e4">Peak  ·  113 contributions</text>
+<text x="832" y="270" text-anchor="end" font-size="15" fill="#c6d6e4">Peak  ·  125 contributions</text>
 </g></svg>
