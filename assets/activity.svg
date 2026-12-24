@@ -3,26 +3,26 @@
 <rect width="864" height="294" rx="16" fill="#101923"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="32" y="34" text-anchor="start" font-size="16" fill="#62e1bc">LAST 180 DAYS</text>
-<text x="832" y="34" text-anchor="end" font-size="15" fill="#c6d6e4">27 Jun 2026 – 23 Dec 2026</text>
-<text x="32" y="81" text-anchor="start" font-size="34" fill="#ffffff">400</text>
+<text x="832" y="34" text-anchor="end" font-size="15" fill="#c6d6e4">28 Jun 2026 – 24 Dec 2026</text>
+<text x="32" y="81" text-anchor="start" font-size="34" fill="#ffffff">399</text>
 <text x="32" y="105" text-anchor="start" font-size="17" fill="#c6d6e4">Contributions</text>
-<text x="302" y="81" text-anchor="start" font-size="34" fill="#ffffff">42</text>
+<text x="302" y="81" text-anchor="start" font-size="34" fill="#ffffff">41</text>
 <text x="302" y="105" text-anchor="start" font-size="17" fill="#c6d6e4">Active days</text>
 <text x="572" y="81" text-anchor="start" font-size="34" fill="#ffffff">10</text>
 <text x="572" y="105" text-anchor="start" font-size="17" fill="#c6d6e4">Longest streak · days</text>
-<rect x="32.00" y="223" width="17.33" height="12" rx="3" fill="#64dfbe"><title>Period 1 · 12</title></rect>
+<rect x="32.00" y="224" width="17.33" height="11" rx="3" fill="#64dfbe"><title>Period 1 · 11</title></rect>
 <rect x="54.22" y="203" width="17.33" height="32" rx="3" fill="#64dfbe"><title>Period 2 · 32</title></rect>
-<rect x="76.44" y="221" width="17.33" height="14" rx="3" fill="#64dfbe"><title>Period 3 · 14</title></rect>
-<rect x="98.67" y="231" width="17.33" height="4" rx="3" fill="#64dfbe"><title>Period 4 · 4</title></rect>
+<rect x="76.44" y="218" width="17.33" height="17" rx="3" fill="#64dfbe"><title>Period 3 · 17</title></rect>
+<rect x="98.67" y="232" width="17.33" height="3" rx="3" fill="#64dfbe"><title>Period 4 · 1</title></rect>
 <rect x="120.89" y="232" width="17.33" height="3" rx="3" fill="#344757"><title>Period 5 · 0</title></rect>
-<rect x="143.11" y="232" width="17.33" height="3" rx="3" fill="#344757"><title>Period 6 · 0</title></rect>
-<rect x="165.33" y="221" width="17.33" height="14" rx="3" fill="#64dfbe"><title>Period 7 · 14</title></rect>
-<rect x="187.56" y="192" width="17.33" height="43" rx="3" fill="#64dfbe"><title>Period 8 · 43</title></rect>
-<rect x="209.78" y="186" width="17.33" height="49" rx="3" fill="#64dfbe"><title>Period 9 · 49</title></rect>
-<rect x="232.00" y="210" width="17.33" height="25" rx="3" fill="#64dfbe"><title>Period 10 · 25</title></rect>
-<rect x="254.22" y="200" width="17.33" height="35" rx="3" fill="#64dfbe"><title>Period 11 · 35</title></rect>
-<rect x="276.44" y="200" width="17.33" height="35" rx="3" fill="#64dfbe"><title>Period 12 · 35</title></rect>
-<rect x="298.67" y="231" width="17.33" height="4" rx="3" fill="#64dfbe"><title>Period 13 · 4</title></rect>
+<rect x="143.11" y="229" width="17.33" height="6" rx="3" fill="#64dfbe"><title>Period 6 · 6</title></rect>
+<rect x="165.33" y="226" width="17.33" height="9" rx="3" fill="#64dfbe"><title>Period 7 · 9</title></rect>
+<rect x="187.56" y="179" width="17.33" height="56" rx="3" fill="#64dfbe"><title>Period 8 · 55</title></rect>
+<rect x="209.78" y="199" width="17.33" height="36" rx="3" fill="#64dfbe"><title>Period 9 · 36</title></rect>
+<rect x="232.00" y="207" width="17.33" height="28" rx="3" fill="#64dfbe"><title>Period 10 · 28</title></rect>
+<rect x="254.22" y="202" width="17.33" height="33" rx="3" fill="#64dfbe"><title>Period 11 · 33</title></rect>
+<rect x="276.44" y="198" width="17.33" height="37" rx="3" fill="#64dfbe"><title>Period 12 · 37</title></rect>
+<rect x="298.67" y="232" width="17.33" height="3" rx="3" fill="#64dfbe"><title>Period 13 · 1</title></rect>
 <rect x="320.89" y="232" width="17.33" height="3" rx="3" fill="#344757"><title>Period 14 · 0</title></rect>
 <rect x="343.11" y="232" width="17.33" height="3" rx="3" fill="#344757"><title>Period 15 · 0</title></rect>
 <rect x="365.33" y="232" width="17.33" height="3" rx="3" fill="#344757"><title>Period 16 · 0</title></rect>
@@ -32,8 +32,8 @@
 <rect x="454.22" y="232" width="17.33" height="3" rx="3" fill="#344757"><title>Period 20 · 0</title></rect>
 <rect x="476.44" y="232" width="17.33" height="3" rx="3" fill="#344757"><title>Period 21 · 0</title></rect>
 <rect x="498.67" y="232" width="17.33" height="3" rx="3" fill="#344757"><title>Period 22 · 0</title></rect>
-<rect x="520.89" y="232" width="17.33" height="3" rx="3" fill="#344757"><title>Period 23 · 0</title></rect>
-<rect x="543.11" y="232" width="17.33" height="3" rx="3" fill="#64dfbe"><title>Period 24 · 3</title></rect>
+<rect x="520.89" y="232" width="17.33" height="3" rx="3" fill="#64dfbe"><title>Period 23 · 2</title></rect>
+<rect x="543.11" y="232" width="17.33" height="3" rx="3" fill="#64dfbe"><title>Period 24 · 1</title></rect>
 <rect x="565.33" y="232" width="17.33" height="3" rx="3" fill="#344757"><title>Period 25 · 0</title></rect>
 <rect x="587.56" y="232" width="17.33" height="3" rx="3" fill="#344757"><title>Period 26 · 0</title></rect>
 <rect x="609.78" y="232" width="17.33" height="3" rx="3" fill="#64dfbe"><title>Period 27 · 1</title></rect>
