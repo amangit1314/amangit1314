@@ -16,6 +16,12 @@ Pulse ranks events using 384-dimensional embeddings and falls back to ordinary s
 
 [Run the browser test](https://github.com/amangit1314/Pulse/blob/master/backend/tests/checkout.mjs) · [See the latency measurements](https://github.com/amangit1314/Pulse/blob/master/docs/VERIFICATION.md) · [CI results](https://github.com/amangit1314/Pulse/actions/workflows/pulse.yml)
 
+### Amanic · Personal AI workspace in development
+
+I built Amanic to pick up a project where I left off. I can search past decisions, turn a next step into a reminder and compare two models on the same prompt. Personal notes stay local and out of model requests.
+
+I tested recovery by backing up SQLite with an open connection, restoring to a fresh database and checking that the saved conversation survived.
+
 ### [Lens](https://github.com/amangit1314/lens) · LLM tracing and evaluation
 
 Lens records Python model calls in SQLite and compares evaluation runs. The offline demo introduces a wrong answer, identifies the failing case and exits with a failure code that CI can catch.
