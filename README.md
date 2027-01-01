@@ -18,9 +18,7 @@ Pulse ranks events using 384-dimensional embeddings and falls back to ordinary s
 
 ### Amanic · Personal AI workspace in development
 
-I built Amanic to pick up a project where I left off. I can search past decisions, turn a next step into a reminder and compare two models on the same prompt. Personal notes stay local and out of model requests.
-
-I tested recovery by backing up SQLite with an open connection, restoring to a fresh database and checking that the saved conversation survived.
+I built a desktop workspace that streams replies to a browser on the same computer. Project chats stay local. I tested it by starting a conversation in one window, replying from the other and deleting the thread in both.
 
 ### [Lens](https://github.com/amangit1314/lens) · LLM tracing and evaluation
 
@@ -30,7 +28,7 @@ Lens records Python model calls in SQLite and compares evaluation runs. The offl
 
 ### [repo-rag](https://github.com/amangit1314/repo-rag) · Repository search with citations
 
-Ask which projects use a technology or how a feature works. The agent chooses GitHub tools, retrieves relevant repository content and cites the sources behind its answer.
+Ask which projects use a technology or how a feature works. The agent chooses GitHub tools, retrieves relevant repository content and cites the sources behind its answer. [My latest tests](https://github.com/amangit1314/repo-rag/blob/feature/scoped-retrieval/tests/unit/test_scope.py) check that a search bound to one repository excludes results from another.
 
 ### [Kramloom](https://github.com/amangit1314/kramloom) · Java practice in the browser
 
@@ -61,6 +59,8 @@ Node.js, NestJS, Express, FastAPI, Python, JavaScript, TypeScript, GraphQL, Go, 
 
 **Databases & storage**<br>
 PostgreSQL, MySQL, DynamoDB, Redis, Prisma, MongoDB, SQLite and Supabase
+
+Exploring [Neon Postgres](https://neon.com/) for hosted vector search and [Neo4j](https://neo4j.com/) for graph queries.
 
 ![Database technologies](https://skillicons.dev/icons?i=postgres,mysql,dynamodb,redis,prisma,mongodb,sqlite,supabase)
 
