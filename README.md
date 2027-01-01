@@ -124,6 +124,13 @@ Expand a period to see contributions, active days and the longest streak within 
 </details>
 
 <details>
+<summary><b>2027</b> · 0 contributions</summary>
+
+![2027 GitHub activity](./assets/2027.svg)
+
+</details>
+
+<details>
 <summary><b>2026</b> · 443 contributions</summary>
 
 ![2026 GitHub activity](./assets/2026.svg)
