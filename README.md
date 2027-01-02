@@ -87,23 +87,22 @@ GitHub measures these percentages by code size. Private projects and professiona
 
 | Language | Share of code |
 | --- | ---: |
-| TypeScript | 53.93% |
-| Dart | 20.16% |
-| Java | 7.81% |
-| JavaScript | 6.19% |
-| Shell | 4.71% |
-| Python | 1.74% |
-| Kotlin | 1.21% |
-| C++ | 1.01% |
-| HTML | 0.99% |
-| CSS | 0.72% |
-| CMake | 0.54% |
-| Ruby | 0.30% |
-| Swift | 0.25% |
-| SCSS | 0.18% |
-| Objective-C | 0.15% |
-| C | 0.05% |
-| PLpgSQL | 0.03% |
+| TypeScript | 51.17% |
+| Dart | 22.19% |
+| Java | 8.59% |
+| JavaScript | 6.10% |
+| Shell | 4.16% |
+| Python | 1.92% |
+| Kotlin | 1.34% |
+| C++ | 1.11% |
+| HTML | 1.09% |
+| CSS | 0.69% |
+| CMake | 0.60% |
+| Ruby | 0.34% |
+| Swift | 0.28% |
+| SCSS | 0.20% |
+| Objective-C | 0.16% |
+| C | 0.06% |
 | Dockerfile | 0.02% |
 | Mako | &lt;0.01% |
 | EJS | &lt;0.01% |
@@ -117,14 +116,14 @@ GitHub measures these percentages by code size. Private projects and professiona
 Expand a period to see contributions, active days and the longest streak within it.
 
 <details>
-<summary><b>All time</b> · 2,351 contributions</summary>
+<summary><b>All time</b> · 2,356 contributions</summary>
 
 ![All time GitHub activity](./assets/all-time.svg)
 
 </details>
 
 <details>
-<summary><b>2027</b> · 0 contributions</summary>
+<summary><b>2027</b> · 5 contributions</summary>
 
 ![2027 GitHub activity](./assets/2027.svg)
 
